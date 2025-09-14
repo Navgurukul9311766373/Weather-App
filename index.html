@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="head"><h1>Weather Web</h1></div>
+    <div id="Weather-container">
+        <h2>Current Weather</h2>
+        
+        <div class="search-container">
+            <input type="text" id="input" placeholder="Enter city name" value="Delhi">
+            <button id="searchbtn">Search</button>
+        </div>
+        
+        <div class="city-name" id="cityName"></div>
+        <img id="weatherIcon" alt="Weather Icon" src="">
+        
+        <div class="temperature-main">
+            <h3>Temperature</h3>
+            <p id="temperature">--°C</p>
+        </div>
+
+        <div class="weather-details">
+            <div class="weather-item">
+                <h3>Humidity</h3>
+                <p id="humidity">--%</p>
+            </div>
+            
+            <div class="weather-item">
+                <h3>Wind Speed</h3>
+                <p id="wind">-- km/h</p>
+            </div>
+        </div>
+        
+        <div class="error-message" id="errorMessage" style="display: none;"></div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
